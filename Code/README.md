@@ -1,6 +1,7 @@
 # Code for the report
 
-Reference copy of the core code behind `Final_Report/`: the Ehrlich benchmark, the
+Reference copy of the core code behind the report
+(`IEORE6617_Fall_2026_Report_eyh2114.pdf` at the root of this repository): the Ehrlich benchmark, the
 initialization (genetic algorithm, supervised fine-tuning), the MargE baseline and its
 search, the evolution-strategies (ES) optimizer, the development experiments and the
 out-of-sample tests.
